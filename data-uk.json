@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:40:31.254Z",
+  "generatedAt": "2026-12-06T15:42:15.942Z",
   "region": "uk",
   "source": "Google News UK (demand) · ONS UK Business Counts / Nomis (market size & growth)",
   "method": "Demand = UK online news interest (Google News, gl=GB) item counts, log-normalised to 1-10 — a UK-weighted media-coverage proxy, not search volume (verticals with no news fall back to the global HN+Wikipedia blend). Size & growth = 80% local-unit counts + 20% YoY growth, ONS UK Business Counts via Nomis (SIC 2007), log-normalised to 1-10.",
@@ -27,23 +27,23 @@
     },
     {
       "name": "Subcontractor scheduling & dispatch",
-      "demandScore": 8.5,
-      "hnScore": 5.2,
+      "demandScore": 8.4,
+      "hnScore": 5.3,
       "wikiScore": 8.4,
       "sizeScore": 9.1,
       "establishments": 250050,
       "growthPct": 2.6,
-      "newsScore": 8.5
+      "newsScore": 8.4
     },
     {
       "name": "Building inspection & surveying",
-      "demandScore": 8.4,
-      "hnScore": 6.6,
+      "demandScore": 8.1,
+      "hnScore": 6.8,
       "wikiScore": 8.6,
       "sizeScore": 8.1,
       "establishments": 22590,
       "growthPct": 6,
-      "newsScore": 8.4
+      "newsScore": 8.1
     },
     {
       "name": "Trades CRM & quoting",
@@ -57,23 +57,23 @@
     },
     {
       "name": "Independent gym / studio ops",
-      "demandScore": 9.4,
+      "demandScore": 9.3,
       "hnScore": 5,
       "wikiScore": 9.9,
       "sizeScore": 7.9,
       "establishments": 15565,
       "growthPct": 6.2,
-      "newsScore": 9.4
+      "newsScore": 9.3
     },
     {
       "name": "Auto repair shop management",
-      "demandScore": 5.8,
+      "demandScore": 6,
       "hnScore": 1,
       "wikiScore": 9.1,
       "sizeScore": 8.2,
       "establishments": 55255,
       "growthPct": 2.1,
-      "newsScore": 5.8
+      "newsScore": 6
     },
     {
       "name": "Salon / barber booking & CRM",
