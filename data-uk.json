@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:39:00.583Z",
+  "generatedAt": "2026-12-08T18:31:56.813Z",
   "region": "uk",
   "source": "Google News UK (demand) · ONS UK Business Counts / Nomis (market size & growth)",
   "method": "Demand = UK online news interest (Google News, gl=GB) item counts, log-normalised to 1-10 — a UK-weighted media-coverage proxy, not search volume (verticals with no news fall back to the global HN+Wikipedia blend). Size & growth = 80% local-unit counts + 20% YoY growth, ONS UK Business Counts via Nomis (SIC 2007), log-normalised to 1-10.",
@@ -7,18 +7,18 @@
   "markets": [
     {
       "name": "Small contractor job management",
-      "demandScore": 9.7,
-      "hnScore": 8.8,
+      "demandScore": 9.6,
+      "hnScore": 9.7,
       "wikiScore": 9.7,
       "sizeScore": 8.5,
       "establishments": 129520,
       "growthPct": 0.9,
-      "newsScore": 9.7
+      "newsScore": 9.6
     },
     {
       "name": "Independent landlord / property mgmt",
       "demandScore": 10,
-      "hnScore": 8.7,
+      "hnScore": 8.8,
       "wikiScore": 9.6,
       "sizeScore": 9.1,
       "establishments": 93915,
@@ -27,13 +27,13 @@
     },
     {
       "name": "Subcontractor scheduling & dispatch",
-      "demandScore": 8.5,
-      "hnScore": 5.4,
+      "demandScore": 8.6,
+      "hnScore": 5.6,
       "wikiScore": 8.4,
       "sizeScore": 9.1,
       "establishments": 250050,
       "growthPct": 2.6,
-      "newsScore": 8.5
+      "newsScore": 8.6
     },
     {
       "name": "Building inspection & surveying",
@@ -57,28 +57,28 @@
     },
     {
       "name": "Independent gym / studio ops",
-      "demandScore": 9.3,
+      "demandScore": 9.4,
       "hnScore": 5,
       "wikiScore": 9.9,
       "sizeScore": 7.9,
       "establishments": 15565,
       "growthPct": 6.2,
-      "newsScore": 9.3
+      "newsScore": 9.4
     },
     {
       "name": "Auto repair shop management",
-      "demandScore": 6,
+      "demandScore": 6.3,
       "hnScore": 1,
       "wikiScore": 9.1,
       "sizeScore": 8.2,
       "establishments": 55255,
       "growthPct": 2.1,
-      "newsScore": 6
+      "newsScore": 6.3
     },
     {
       "name": "Salon / barber booking & CRM",
       "demandScore": 10,
-      "hnScore": 2.9,
+      "hnScore": 3,
       "wikiScore": 9.9,
       "sizeScore": 8.4,
       "establishments": 53640,
@@ -87,18 +87,18 @@
     },
     {
       "name": "Independent restaurant back-office",
-      "demandScore": 8.6,
-      "hnScore": 5.8,
+      "demandScore": 8.7,
+      "hnScore": 5.9,
       "wikiScore": 10,
       "sizeScore": 8.5,
       "establishments": 76300,
       "growthPct": 3.6,
-      "newsScore": 8.6
+      "newsScore": 8.7
     },
     {
       "name": "Small professional services (acct/law)",
       "demandScore": 10,
-      "hnScore": 7.7,
+      "hnScore": 7.1,
       "wikiScore": 9.8,
       "sizeScore": 8.3,
       "establishments": 71260,
