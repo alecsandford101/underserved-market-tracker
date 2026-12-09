@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:31:16.830Z",
+  "generatedAt": "2026-12-09T21:04:15.740Z",
   "region": "us",
   "source": "Hacker News + Wikipedia (demand) · BLS QCEW (market size & growth)",
   "method": "Demand = 50% HN discussion (3y) + 50% Wikipedia pageviews (12mo). Size & growth = 80% establishment counts + 20% YoY establishment growth, BLS QCEW 2024. All log-normalised to 1-10. hnScore/wikiScore exposed so the dashboard can re-mix demand.",
@@ -16,8 +16,8 @@
     },
     {
       "name": "Independent landlord / property mgmt",
-      "demandScore": 9.2,
-      "hnScore": 8.8,
+      "demandScore": 9.1,
+      "hnScore": 8.7,
       "wikiScore": 9.6,
       "sizeScore": 8.2,
       "establishments": 145687,
@@ -34,8 +34,8 @@
     },
     {
       "name": "Building inspection & surveying",
-      "demandScore": 8.4,
-      "hnScore": 8.1,
+      "demandScore": 8.2,
+      "hnScore": 7.8,
       "wikiScore": 8.6,
       "sizeScore": 6.3,
       "establishments": 8594,
@@ -80,7 +80,7 @@
     {
       "name": "Independent restaurant back-office",
       "demandScore": 7.9,
-      "hnScore": 5.9,
+      "hnScore": 5.8,
       "wikiScore": 10,
       "sizeScore": 8.8,
       "establishments": 619919,
@@ -88,7 +88,7 @@
     },
     {
       "name": "Small professional services (acct/law)",
-      "demandScore": 8.8,
+      "demandScore": 8.7,
       "hnScore": 7.7,
       "wikiScore": 9.8,
       "sizeScore": 8.6,
