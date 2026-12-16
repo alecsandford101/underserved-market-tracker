@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:49:37.873Z",
+  "generatedAt": "2026-12-16T02:21:33.920Z",
   "region": "us",
   "source": "Hacker News + Wikipedia (demand) · BLS QCEW (market size & growth)",
   "method": "Demand = 50% HN discussion (3y) + 50% Wikipedia pageviews (12mo). Size & growth = 80% establishment counts + 20% YoY establishment growth, BLS QCEW 2024. All log-normalised to 1-10. hnScore/wikiScore exposed so the dashboard can re-mix demand.",
@@ -7,8 +7,8 @@
   "markets": [
     {
       "name": "Small contractor job management",
-      "demandScore": 9.8,
-      "hnScore": 10,
+      "demandScore": 9.3,
+      "hnScore": 8.9,
       "wikiScore": 9.7,
       "sizeScore": 8.9,
       "establishments": 879970,
@@ -35,7 +35,7 @@
     {
       "name": "Building inspection & surveying",
       "demandScore": 8.4,
-      "hnScore": 8.1,
+      "hnScore": 8.2,
       "wikiScore": 8.6,
       "sizeScore": 6.3,
       "establishments": 8594,
