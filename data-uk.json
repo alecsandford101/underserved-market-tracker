@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:23:21.797Z",
+  "generatedAt": "2026-12-31T14:36:00.273Z",
   "region": "uk",
   "source": "Google News UK (demand) · ONS UK Business Counts / Nomis (market size & growth)",
   "method": "Demand = UK online news interest (Google News, gl=GB) item counts, log-normalised to 1-10 — a UK-weighted media-coverage proxy, not search volume (verticals with no news fall back to the global HN+Wikipedia blend). Size & growth = 80% local-unit counts + 20% YoY growth, ONS UK Business Counts via Nomis (SIC 2007), log-normalised to 1-10.",
@@ -17,13 +17,13 @@
     },
     {
       "name": "Independent landlord / property mgmt",
-      "demandScore": 10,
+      "demandScore": 9.9,
       "hnScore": 8.9,
       "wikiScore": 9.6,
       "sizeScore": 9.1,
       "establishments": 93915,
       "growthPct": 7.6,
-      "newsScore": 10
+      "newsScore": 9.9
     },
     {
       "name": "Subcontractor scheduling & dispatch",
@@ -37,13 +37,13 @@
     },
     {
       "name": "Building inspection & surveying",
-      "demandScore": 8.1,
-      "hnScore": 8.2,
+      "demandScore": 7.9,
+      "hnScore": 6.7,
       "wikiScore": 8.6,
       "sizeScore": 8.1,
       "establishments": 22590,
       "growthPct": 6,
-      "newsScore": 8.1
+      "newsScore": 7.9
     },
     {
       "name": "Trades CRM & quoting",
